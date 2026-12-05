@@ -2,7 +2,7 @@
 
 @theme {
   --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-display: "Fraunces Variable", Georgia, "Times New Roman", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --color-ink: #1c1917;
@@ -69,7 +69,13 @@
   }
 
   a {
-    @apply text-accent underline-offset-4 hover:underline;
+    @apply text-accent underline-offset-4;
+  }
+
+  /* Running text: color alone is not enough to recognize a link. */
+  main p a,
+  .prose-guide a {
+    @apply underline;
   }
 }
 

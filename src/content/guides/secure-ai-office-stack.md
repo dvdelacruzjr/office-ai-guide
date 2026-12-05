@@ -1,6 +1,6 @@
 ---
 title: A secure AI office stack for a small team
-summary: A practical stack for using AI at work — a password manager, business access, admin settings on the AI plans, and written data rules — with 1Password and NordLayer as examples, not requirements.
+summary: Password manager, business access, AI admin settings, and data rules for a small team. 1Password and NordLayer are examples.
 tool: Multi-Tool
 department: Leadership & Strategy
 difficulty: Intermediate
