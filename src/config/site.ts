@@ -20,6 +20,8 @@ export const siteConfig = {
     { label: 'Contact', href: '/contact/' },
     { label: 'Privacy', href: '/privacy/' },
     { label: 'Terms', href: '/terms/' },
+    { label: 'Subscription terms', href: '/subscription-terms/' },
+    { label: 'Disclaimer', href: '/disclaimer/' },
     { label: 'Affiliate disclosure', href: '/affiliate-disclosure/' },
   ],
   tools: [

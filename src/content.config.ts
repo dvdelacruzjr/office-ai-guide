@@ -27,4 +27,19 @@ const guides = defineCollection({
   }),
 });
 
-export const collections = { guides };
+const premium = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/premium' }),
+  schema: z.object({
+    title: z.string(),
+    summary: z.string(),
+    tool: toolEnum,
+    department: departmentEnum,
+    difficulty: difficultyEnum,
+    timeToComplete: z.string(),
+    publishedDate: z.coerce.date(),
+    teaserSlug: z.string(),
+    updatedDate: z.coerce.date().optional(),
+  }),
+});
+
+export const collections = { guides, premium };

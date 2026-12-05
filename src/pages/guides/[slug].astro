@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import GuideCard from '../../components/GuideCard.astro';
 import ToolBadge from '../../components/ToolBadge.astro';
+import GuideDisclaimer from '../../components/GuideDisclaimer.astro';
 import { absoluteUrl, isoDate, unescapeHeading } from '../../lib/seo';
 
 export async function getStaticPaths() {
@@ -95,6 +96,7 @@ const published = guide.data.publishedDate.toLocaleDateString('en-US', {
       </aside>
 
       <div class="prose-guide max-w-[44rem]">
+        <GuideDisclaimer />
         <Content />
       </div>
     </div>
