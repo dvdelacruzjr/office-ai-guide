@@ -18,7 +18,7 @@ const highlighted = highlightPlaceholders(prompt.prompt);
       {prompt.department}
     </span>
   </div>
-  <h3 class="mt-3 text-lg font-semibold text-ink">{prompt.title}</h3>
+  <h2 class="mt-3 text-lg font-semibold text-ink">{prompt.title}</h2>
   <p class="mt-2 text-sm text-ink-muted">{prompt.summary}</p>
   <pre class="mt-4 max-h-72 flex-1 overflow-auto whitespace-pre-wrap rounded-xl border border-line bg-[var(--code-bg)] p-4 font-mono text-[12.5px] leading-relaxed text-stone-100" set:html={highlighted}></pre>
   <div class="mt-4 flex justify-end">
