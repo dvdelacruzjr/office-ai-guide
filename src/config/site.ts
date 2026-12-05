@@ -14,12 +14,15 @@ export const siteConfig = {
     { label: 'Guides', href: '/guides/' },
     { label: 'Prompt Library', href: '/prompts/' },
     { label: 'Compare Tools', href: '/tools/' },
+    { label: 'Premium', href: '/premium/' },
   ],
   legal: [
     { label: 'About', href: '/about/' },
     { label: 'Contact', href: '/contact/' },
     { label: 'Privacy', href: '/privacy/' },
     { label: 'Terms', href: '/terms/' },
+    { label: 'Subscription terms', href: '/subscription-terms/' },
+    { label: 'Disclaimer', href: '/disclaimer/' },
     { label: 'Affiliate disclosure', href: '/affiliate-disclosure/' },
   ],
   tools: [
