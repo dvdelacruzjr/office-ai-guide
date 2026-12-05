@@ -53,7 +53,7 @@ Example, not a customer story: an owner asks the office which AI tools they used
 
 The premium draft is a rollout kit: a policy template, an approved-tools list, a do and don’t table, a training outline, and an employee acknowledgment you can paste into your own form tool. You still need your own counsel before anyone signs it.
 
-Nothing is for sale yet. Pricing is TBD — pending Don's decision.
+Nothing is for sale yet. $9.99/month (introductory price), or $99/year (save about 2 months). Founding members lock that rate while the subscription stays active.
 
 [Unlock the full guide](/premium/)
 

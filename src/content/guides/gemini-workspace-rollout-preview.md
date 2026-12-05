@@ -51,7 +51,7 @@ Example, not a customer story: a 40-person company on Business Standard lets fiv
 
 The premium draft covers Gemini in Gmail, Docs, Sheets, Meet, and Drive, the admin and data-protection settings to verify, a 30-day rollout, role prompts for sales, admin, finance, and HR, and how this compares with Microsoft 365 Copilot for a small office.
 
-Nothing is for sale yet. Pricing is TBD — pending Don's decision.
+Nothing is for sale yet. $9.99/month (introductory price), or $99/year (save about 2 months). Founding members lock that rate while the subscription stays active.
 
 [Unlock the full guide](/premium/)
 

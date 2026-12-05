@@ -53,7 +53,7 @@ Example, not a customer story: an office of 20 people wants new website inquirie
 
 The premium draft has ready-to-build Zaps for lead intake, invoice and receipt filing, meeting follow-ups, onboarding checklists, and AI steps with ChatGPT or Claude. Each one lists the trigger, the steps, the filter, the error handling, how tasks add up, and a security note.
 
-Nothing is for sale yet. Pricing is TBD — pending Don's decision.
+Nothing is for sale yet. $9.99/month (introductory price), or $99/year (save about 2 months). Founding members lock that rate while the subscription stays active.
 
 [Unlock the full guide](/premium/)
 
