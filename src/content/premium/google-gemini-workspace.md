@@ -1,6 +1,6 @@
 ---
 title: Google Gemini for Google Workspace
-summary: A rollout guide for a US office of 10 to 100 people — what Gemini does in the Workspace apps, which admin switches exist, a 30-day plan, role prompts, and how this differs from Microsoft 365 Copilot.
+summary: What Gemini does in Gmail, Docs, Sheets, Meet, and Drive, plus admin setup and a 30-day rollout for a small office.
 tool: Multi-Tool
 department: Leadership & Strategy
 difficulty: Intermediate

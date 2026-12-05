@@ -14,6 +14,7 @@ export const siteConfig = {
     { label: 'Guides', href: '/guides/' },
     { label: 'Prompt Library', href: '/prompts/' },
     { label: 'Compare Tools', href: '/tools/' },
+    { label: 'Premium', href: '/premium/' },
   ],
   legal: [
     { label: 'About', href: '/about/' },
